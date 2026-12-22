@@ -1,6 +1,3 @@
-provider "aws"{
-    region = "ap-southeast-1"
-}
 
 resource "aws_instance" "devops" {
   ami           = data.aws_ami.amzn-linux-2023-ami.id
